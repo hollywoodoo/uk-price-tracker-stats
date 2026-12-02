@@ -1,6 +1,6 @@
 # UK Price Tracker Stats 2026
 
-> When is the best time to buy in the UK? Live data from BuySignal's tracking of 236,060+ deals.
+> When is the best time to buy in the UK? Live data from BuySignal's tracking of 211,234+ deals.
 
 🌐 **Source:** [buysignal.deals](https://buysignal.deals) | [Live Deals](https://buysignal.deals/live-uk-deals-2026)
 
@@ -8,23 +8,23 @@
 
 | Category | Avg Discount | Best Time to Buy | Worth Waiting? |
 |---|---|---|---|
-| Football Boots | 46.5% | Year-round | ✅ Yes |
-| Beachwear | 46.1% | Year-round | ✅ Yes |
-| Basketball | 44.2% | Year-round | ✅ Yes |
-| Swimwear | 42.8% | Year-round | ✅ Yes |
-| Kids Clothing | 42.5% | Year-round | ✅ Yes |
-| Co-ords | 42.1% | Year-round | ✅ Yes |
-| Maternity | 40.4% | Year-round | ✅ Yes |
-| Suits & Blazers | 40.3% | Year-round | ✅ Yes |
-| Shorts | 40.1% | Year-round | ✅ Yes |
-| Sandals | 39.8% | Year-round | ✅ Yes |
-| Dresses & Skirts | 39.7% | Year-round | ✅ Yes |
+| Football Boots | 46.2% | Year-round | ✅ Yes |
+| Beachwear | 45.7% | Year-round | ✅ Yes |
+| Basketball | 44.8% | Year-round | ✅ Yes |
+| Swimwear | 43.5% | Year-round | ✅ Yes |
+| Co-ords | 41.8% | Year-round | ✅ Yes |
+| Suits & Blazers | 41.5% | Year-round | ✅ Yes |
+| Sandals | 40.7% | Year-round | ✅ Yes |
+| Dresses & Skirts | 40.2% | Year-round | ✅ Yes |
+| Maternity | 40.1% | Year-round | ✅ Yes |
+| Shorts | 39.9% | Year-round | ✅ Yes |
+| Clothing | 39.9% | Year-round | ✅ Yes |
 
 ## Key Stats (December 2026, BuySignal data)
 
-- **236,060 live UK deals** tracked daily
+- **211,234 live UK deals** tracked daily
 - **GAP** leads all retailers: 52.4% average discount
-- **LAPTOPS DIRECT** lowest: 21.4% average discount
+- **LAPTOPS DIRECT** lowest: 21.5% average discount
 
 ## Best UK Retailers for Discounts
 
@@ -32,9 +32,9 @@
 |---|---|---|
 | 1 | GAP | 52.4% |
 | 2 | SPORTS DIRECT | 50.4% |
-| 3 | H&M | 47.5% |
-| 4 | UNIQLO | 44.3% |
-| 5 | THE_PERFUME_SHOP | 44.2% |
+| 3 | H&M | 47.7% |
+| 4 | THE_PERFUME_SHOP | 44.3% |
+| 5 | UNIQLO | 44.0% |
 
 ## Price Alert Tips
 
