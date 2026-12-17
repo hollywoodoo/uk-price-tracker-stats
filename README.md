@@ -1,6 +1,6 @@
 # UK Price Tracker Stats 2026
 
-> When is the best time to buy in the UK? Live data from BuySignal's tracking of 179,695+ deals.
+> When is the best time to buy in the UK? Live data from BuySignal's tracking of 182,192+ deals.
 
 🌐 **Source:** [buysignal.deals](https://buysignal.deals) | [Live Deals](https://buysignal.deals/live-uk-deals-2026)
 
@@ -8,33 +8,33 @@
 
 | Category | Avg Discount | Best Time to Buy | Worth Waiting? |
 |---|---|---|---|
-| Basketball | 48.2% | Year-round | ✅ Yes |
-| Football Boots | 47.6% | Year-round | ✅ Yes |
-| Swimwear | 44.9% | Year-round | ✅ Yes |
-| Beachwear | 44.1% | Year-round | ✅ Yes |
-| Kids Clothing | 43.9% | Year-round | ✅ Yes |
-| Sandals | 42.7% | Year-round | ✅ Yes |
-| Suits & Blazers | 41.7% | Year-round | ✅ Yes |
-| Shorts | 41.5% | Year-round | ✅ Yes |
-| Dresses & Skirts | 41.3% | Year-round | ✅ Yes |
-| Trainers | 40.1% | Year-round | ✅ Yes |
-| Co-ords | 40.1% | Year-round | ✅ Yes |
+| Basketball | 48.5% | Year-round | ✅ Yes |
+| Football Boots | 47.2% | Year-round | ✅ Yes |
+| Swimwear | 44.6% | Year-round | ✅ Yes |
+| Beachwear | 43.4% | Year-round | ✅ Yes |
+| Kids Clothing | 42.6% | Year-round | ✅ Yes |
+| Sandals | 42.0% | Year-round | ✅ Yes |
+| Shorts | 41.1% | Year-round | ✅ Yes |
+| Suits & Blazers | 40.8% | Year-round | ✅ Yes |
+| Dresses & Skirts | 40.8% | Year-round | ✅ Yes |
+| Eau de Toilette | 40.1% | Year-round | ✅ Yes |
+| Co-ords | 39.6% | Year-round | ✅ Yes |
 
 ## Key Stats (December 2026, BuySignal data)
 
-- **179,695 live UK deals** tracked daily
-- **GAP** leads all retailers: 52.4% average discount
-- **LAPTOPS DIRECT** lowest: 21.8% average discount
+- **182,192 live UK deals** tracked daily
+- **GAP** leads all retailers: 52.5% average discount
+- **LAPTOPS DIRECT** lowest: 21.5% average discount
 
 ## Best UK Retailers for Discounts
 
 | Rank | Retailer | Avg Discount |
 |---|---|---|
-| 1 | GAP | 52.4% |
-| 2 | SPORTS DIRECT | 50.1% |
-| 3 | H&M | 45.0% |
-| 4 | UNIQLO | 44.1% |
-| 5 | END | 43.3% |
+| 1 | GAP | 52.5% |
+| 2 | SPORTS DIRECT | 50.0% |
+| 3 | THE NORTH FACE | 48.0% |
+| 4 | H&M | 44.9% |
+| 5 | END | 44.1% |
 
 ## Price Alert Tips
 
