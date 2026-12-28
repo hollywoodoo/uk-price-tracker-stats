@@ -1,6 +1,6 @@
 # UK Price Tracker Stats 2026
 
-> When is the best time to buy in the UK? Live data from BuySignal's tracking of 220,669+ deals.
+> When is the best time to buy in the UK? Live data from BuySignal's tracking of 216,129+ deals.
 
 🌐 **Source:** [buysignal.deals](https://buysignal.deals) | [Live Deals](https://buysignal.deals/live-uk-deals-2026)
 
@@ -8,33 +8,33 @@
 
 | Category | Avg Discount | Best Time to Buy | Worth Waiting? |
 |---|---|---|---|
-| Football Boots | 45.0% | Year-round | ✅ Yes |
-| Basketball | 44.7% | Year-round | ✅ Yes |
-| Swimwear | 43.6% | Year-round | ✅ Yes |
-| Suits & Blazers | 42.8% | Year-round | ✅ Yes |
+| Basketball | 44.6% | Year-round | ✅ Yes |
+| Football Boots | 44.5% | Year-round | ✅ Yes |
+| Swimwear | 44.1% | Year-round | ✅ Yes |
+| Suits & Blazers | 42.9% | Year-round | ✅ Yes |
 | Kids Clothing | 42.8% | Year-round | ✅ Yes |
-| Beachwear | 42.6% | Year-round | ✅ Yes |
-| Maternity | 41.7% | Year-round | ✅ Yes |
-| Sandals | 41.5% | Year-round | ✅ Yes |
-| Dresses & Skirts | 41.3% | Year-round | ✅ Yes |
+| Beachwear | 42.7% | Year-round | ✅ Yes |
+| Dresses & Skirts | 41.4% | Year-round | ✅ Yes |
+| Sandals | 41.3% | Year-round | ✅ Yes |
+| Maternity | 41.1% | Year-round | ✅ Yes |
 | Shorts | 40.2% | Year-round | ✅ Yes |
 | Co-ords | 40.0% | Year-round | ✅ Yes |
 
 ## Key Stats (December 2026, BuySignal data)
 
-- **220,669 live UK deals** tracked daily
-- **GAP** leads all retailers: 51.4% average discount
-- **LAPTOPS DIRECT** lowest: 20.9% average discount
+- **216,129 live UK deals** tracked daily
+- **GAP** leads all retailers: 51.5% average discount
+- **LAPTOPS DIRECT** lowest: 21.0% average discount
 
 ## Best UK Retailers for Discounts
 
 | Rank | Retailer | Avg Discount |
 |---|---|---|
-| 1 | GAP | 51.4% |
-| 2 | SPORTS DIRECT | 49.0% |
+| 1 | GAP | 51.5% |
+| 2 | SPORTS DIRECT | 48.7% |
 | 3 | THE NORTH FACE | 47.9% |
-| 4 | H&M | 45.4% |
-| 5 | END | 44.0% |
+| 4 | H&M | 45.3% |
+| 5 | END | 44.1% |
 
 ## Price Alert Tips
 
